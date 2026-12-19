@@ -1,0 +1,6 @@
+{
+  "name": "Kanso Supply",
+  "description": "Curated architectural homeware, lighting, and precision desk objects with Express.js backend, user accounts, shopping bag, and order processing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
